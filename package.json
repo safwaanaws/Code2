@@ -1,0 +1,19 @@
+{
+  "name": "sca-e2e-vulnerable-repo",
+  "version": "1.0.0",
+  "description": "Tiny intentionally vulnerable app for ThreatMap SCA end-to-end testing",
+  "private": true,
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "axios": "0.21.1",
+    "express": "3.21.2",
+    "handlebars": "4.0.12",
+    "jquery": "1.12.4",
+    "lodash": "4.17.20",
+    "minimist": "0.0.8",
+    "node-forge": "0.10.0"
+  }
+}
