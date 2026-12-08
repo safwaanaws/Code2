@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    name: test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify SCA manifests present
+        run: |
+          set -e
+          test -f package.json
+          test -f requirements.txt
+          test -f pom.xml
+          test -f go.mod
+          test -f Gemfile
+          echo "All expected manifests found"
+
+      - name: Syntax-check Node entrypoint
+        run: node --check app.js
+
+      - name: Syntax-check Python entrypoint
+        run: python3 -m py_compile app.py
+
+      - name: CI passed
+        run: echo "CI OK — safe for auto-merge testing"
