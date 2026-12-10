@@ -10,7 +10,7 @@
   "dependencies": {
     "axios": "0.21.1",
     "express": "3.21.2",
-    "handlebars": "4.0.12",
+    "handlebars": "4.7.10",
     "jquery": "1.12.4",
     "lodash": "4.17.20",
     "minimist": "0.0.8",
