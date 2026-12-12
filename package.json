@@ -13,7 +13,7 @@
     "handlebars": "4.0.12",
     "jquery": "1.12.4",
     "lodash": "4.17.20",
-    "minimist": "0.0.8",
+    "minimist": "0.2.4",
     "node-forge": "0.10.0"
   }
 }
