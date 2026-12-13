@@ -4,5 +4,5 @@ urllib3==1.26.20
 PyYAML==5.3.1
 requests==2.19.1
 psycopg2-binary==2.8.6
-mysql-connector-python==8.0.28
+mysql-connector-python==8.4.0
 Jinja2==2.10.1
